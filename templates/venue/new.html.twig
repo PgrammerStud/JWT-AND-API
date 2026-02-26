@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Venue{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <div class="card">
+            <h1>Create new Venue</h1>
+
+            {{ include('venue/_form.html.twig') }}
+
+            <a href="{{ path('app_venue_index') }}" class="btn btn-secondary mt-1">Back to list</a>
+        </div>
+    </div>
+{% endblock %}

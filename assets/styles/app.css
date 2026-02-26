@@ -1,3 +1,203 @@
 body {
-    background-color: skyblue;
+    background-color: #f4f7fb;
+    color: #222;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.4;
 }
+
+/* Layout helpers */
+.container {
+    max-width: 980px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #e6ecf2;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(35, 47, 63, 0.04);
+    padding: 20px;
+}
+
+/* Auth (login / register) */
+.auth-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    padding: 24px 0;
+}
+
+.auth-card {
+    width: 420px;
+}
+
+.auth-card h1 {
+    font-size: 20px;
+    margin: 0 0 12px 0;
+}
+
+.auth-form label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #394452;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"],
+.auth-form textarea,
+.crud-form input,
+.crud-form textarea,
+.crud-form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6e0ea;
+    border-radius: 6px;
+    background: #fbfdff;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+/* Bootstrap-like helper used in some generated templates */
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6e0ea;
+    border-radius: 6px;
+    background: #fbfdff;
+    box-sizing: border-box;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+.form-row .col {
+    flex: 1 1 0;
+}
+
+.help-text {
+    font-size: 12px;
+    color: #6b7a89;
+    margin-top: -8px;
+    margin-bottom: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: linear-gradient(180deg,#166fe5,#145cd6);
+    color: #fff;
+    border-color: rgba(4, 74, 173, 0.15);
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #16405c;
+    border: 1px solid #d6e0ea;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.error {
+    color: #b32727;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* CRUD styles (events / venues) */
+.crud-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.crud-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.crud-list-table th,
+.crud-list-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.crud-list-table th {
+    background: #fbfdff;
+    font-size: 13px;
+    color: #394452;
+}
+
+.crud-list-table tr:hover td {
+    background: #fbfbff;
+}
+
+.crud-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.empty-state {
+    padding: 28px;
+    text-align: center;
+    color: #6b7a89;
+}
+
+.crud-form {
+    margin-top: 8px;
+}
+
+.field-inline {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.muted {
+    color: #6b7a89;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .container { padding: 0 12px; }
+    .auth-card { width: 100%; }
+    .form-row { flex-direction: column; }
+}
+
+/* Utility */
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mt-1 { margin-top: 8px; }
+.text-center { text-align: center; }
+

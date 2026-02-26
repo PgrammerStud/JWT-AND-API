@@ -1,0 +1,33 @@
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: web_development_password
+      MYSQL_DATABASE: web_development
+      MYSQL_USER: web_development_user
+      MYSQL_PASSWORD: web_development_password
+    ports:
+      - "3309:3306"  
+    volumes:
+      - mysql_data_webdevelopment:/var/lib/mysql
+    networks:
+      - webdevelopment_network
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    restart: unless-stopped
+    environment:
+      PMA_HOST: mysql
+      PMA_PASSWORD: web_development_password
+    ports:
+      - "8081:80"    
+    depends_on:
+      - mysql
+    networks:
+      - webdevelopment_network
+volumes:
+  mysql_data_webdevelopment:
+
+networks:
+  webdevelopment_network:
