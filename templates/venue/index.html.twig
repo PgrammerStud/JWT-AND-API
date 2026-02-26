@@ -7,6 +7,7 @@
         <div class="crud-header">
             <h1>Venue index</h1>
             <a href="{{ path('app_venue_new') }}" class="btn btn-primary">Create new</a>
+             <a href="{{ path('app_event_new') }}" class="btn btn-primary">Create new event</a>
         </div>
 
         <table class="crud-list-table">
@@ -38,5 +39,6 @@
         {% endfor %}
         </tbody>
         </table>
+         <a href="{{ path('app_logout') }}" class="btn btn-primary">Logout</a>
     </div>
 {% endblock %}
